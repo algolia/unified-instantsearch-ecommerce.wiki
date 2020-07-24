@@ -8,10 +8,10 @@ While you would still have to push your data to Algolia, the goal of Unified Ins
 
 ## Table of contents
 
-1. [Getting started](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/1.-Getting-started)
-2. [Configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/2.-Configuration-options)
-3. [Customizing the search UI](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/3.-Customizing-the-search-UI)
-4. [Adjusting the styling](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/4.-Adjusting-the-styling)
+1. [Getting started](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Getting-started)
+2. [Configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options)
+3. [Customizing the search UI](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Customizing-the-search-UI)
+4. [Adjusting the styling](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Adjusting-the-styling)
 
 ## Project overview
 
@@ -45,7 +45,7 @@ The entry point of the project is [`src/index.js`](https://github.com/algolia/un
 
 All React components live under [`src/components/`](https://github.com/algolia/unified-instantsearch-ecommerce/tree/master/src/components). Each custom component comes with its own, colocated Sass stylesheet. It makes it easier to find and edit styles for a given component, or remove associated styles when deleting a custom component.
 
-> Read more on [customizing the search UI](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/3.-Customizing-the-search-UI)
+> Read more on [customizing the search UI](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Customizing-the-search-UI)
 
 #### Styles
 
@@ -58,4 +58,4 @@ The styles are organized in several layers:
 
 JavaScript files import stylesheets as dependencies. Since custom components import their associated stylesheets, you won't import unused CSS when you don't use a custom component.
 
-> Read more on [adjusting styles](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/4.-Adjusting-the-styling)
+> Read more on [adjusting styles](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Adjusting-the-styling)
