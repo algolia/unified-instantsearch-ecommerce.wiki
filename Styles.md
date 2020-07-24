@@ -29,9 +29,9 @@ If you want to use the same font stack as your main website, we recommend you ch
 
 ## `breakpoints`
 
-The different screen width at which the UI responds to provide variable styling.
-
 > `object` | required
+
+The different screen width at which the UI responds to provide variable styling.
 
 | Key | Type | Description |
 | --- | --- | --- |
