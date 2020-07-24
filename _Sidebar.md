@@ -1,6 +1,6 @@
 * [**Home**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki)
 * [**Getting Started**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Getting-started)
-* **Configuration options**
+* [**Configuration options**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options)
   * [Base configuration](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Base-configuration)
   * [Insights, Analytics and Personalization](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Insights,-Analytics-and-Personalization)
   * [Sort-by](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Sort-by)
