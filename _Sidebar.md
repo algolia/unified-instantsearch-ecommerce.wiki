@@ -7,4 +7,4 @@
   * [Refinements](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Refinements)
   * [Query Suggestions](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Query-Suggestions)
   * [Styles](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Styles)
-* [**Adjusting the styling**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/4.-Adjusting-the-styling)
+* [**Adjusting the styling**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Adjusting-the-styling)
