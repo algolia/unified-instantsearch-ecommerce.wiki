@@ -35,9 +35,9 @@ While the project contains many files, the only place you need to be concerned a
 
 You can configure the project in the [`src/config/`](https://github.com/algolia/unified-instantsearch-ecommerce/tree/master/src/config) directory. Unless you need to tweak the components and styles, **this is the only place where you'll need to make edits**.
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you tailor the project to your needs. To learn more about how to configure it, head over to the [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/2.-Configuration-options).
+The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you tailor the project to your needs. To learn more about how to configure it, head over to the [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options).
 
-> Read more on [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/2.-Configuration-options)
+> Read more on [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options)
 
 #### Components
 
