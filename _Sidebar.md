@@ -1,0 +1,5 @@
+* [Home](https://github.com/algolia/unified-instantsearch-ecommerce/wiki)
+* [Getting Started](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/1.-Getting-started)
+* [Configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/2.-Configuration-options)
+* [Customizing the search UI](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/3.-Customizing-the-search-UI)
+* [Adjusting the styling](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/4.-Adjusting-the-styling)
