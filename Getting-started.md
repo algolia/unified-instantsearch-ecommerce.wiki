@@ -1,6 +1,6 @@
 Follow the few steps below to start using Unified InstantSearch E-Commerce.
 
-1. **Push your data to Algolia** (following the [required data schema](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/3.-Customizing-the-search-UI)),
+1. **Push your data to Algolia**,
 2. [**Fork this GitHub repository**](https://help.github.com/en/github/getting-started-with-github/fork-a-repo) to your own,
 3. **Replace the values in [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js)** to better match your needs,
 4. **Run `npm run export` (or `yarn export`)** to build the JS and CSS files,
