@@ -1,0 +1,1 @@
+Next: [Insights, Analytics and Personalization](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Insights,-Analytics-and-Personalization)
