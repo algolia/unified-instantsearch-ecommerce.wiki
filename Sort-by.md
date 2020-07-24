@@ -36,3 +36,12 @@ const config = {
   ],
 };
 ```
+
+**Example with no additional sorting:**
+
+```js
+const config = {
+  // ...
+  sorts: [],
+};
+```
