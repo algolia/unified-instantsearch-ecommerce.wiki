@@ -1,6 +1,8 @@
-> `object[]`
-
 A refinement acts as a search filter on the search UI's left panel. The order of each refinement follows the declaration order in the configuration file.
+
+## `refinements`
+
+> `object[]`
 
 Each refinement object contains the following properties:
 
