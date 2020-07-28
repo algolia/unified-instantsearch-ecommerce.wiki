@@ -1,4 +1,4 @@
-The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) is where you can customize the project.
+The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) is where you can customize the project.
 
 It's broken down into different sections that allow you to customize every aspect of the search experience, from setting up your Algolia index to wiring analytics and Personalization, setting refinement and sorting options, displaying Query Suggestions, and adjusting the look and feel of the UI.
 
