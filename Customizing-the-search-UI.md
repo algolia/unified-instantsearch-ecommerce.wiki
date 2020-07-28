@@ -10,7 +10,7 @@ Unified InstantSearch E-Commerce offers four types of refinements:
 * Hierarchical
 * Slider
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you set the refinements. See [**Refinements**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Refinements).
+The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) file lets you set the refinements. See [**Refinements**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Refinements).
 
 ## Sorting
 
@@ -18,10 +18,10 @@ Algolia sorts search results by relevance, using its ranking formula. Yet, you c
 
 The sorting option displays a list of indices, allowing a user to change the way hits are sorted.
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you set the sorting options. See [**Sort-by**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Sort-by).
+The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) file lets you set the sorting options. See [**Sort-by**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Sort-by).
 
 ## Hits
 
 When Algolia returns results, the search UI displays them as a list of hits, as a grid or a list. Each hit displays detail about the search result, leveraging the attributes of its record.
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you customize the hits. See [**`hitComponent`**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Base-configuration#hitcomponent).
+The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) file lets you customize the hits. See [**`hitComponent`**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Base-configuration#hitcomponent).
