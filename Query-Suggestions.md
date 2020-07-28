@@ -14,13 +14,10 @@ Your Algolia Query Suggestions index:
 **Example:**
 
 ```js
-const config = {
-  // ...
-  suggestionsIndex: {
-    indexName: 'instant_search_demo_query_suggestions',
-    searchParameters: {
-      hitsPerPage: 6,
-    },
+export const suggestionsIndex = {
+  indexName: 'instant_search_demo_query_suggestions',
+  searchParameters: {
+    hitsPerPage: 6,
   },
 };
 ```
