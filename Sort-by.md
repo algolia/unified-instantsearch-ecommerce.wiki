@@ -22,10 +22,6 @@ const config = {
   // ...
   sorts: [
     {
-      label: 'Relevance',
-      value: 'instant_search',
-    },
-    {
       label: 'Best price',
       value: 'instant_search_price_asc',
     },
