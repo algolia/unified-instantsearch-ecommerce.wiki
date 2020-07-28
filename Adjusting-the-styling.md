@@ -2,7 +2,7 @@ Unified InstantSearch E-Commerce comes with a default theme that you can customi
 
 ## Styling options
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you adjust the styling. See [**Styles**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Styles).
+The [configuration file](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) file lets you adjust the styling. See [**Styles**](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Styles).
 
 ## Styling the search button
 
