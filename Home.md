@@ -35,13 +35,13 @@ While the project contains many files, the only place you need to be concerned a
 
 You can configure the project in the [`src/config/`](https://github.com/algolia/unified-instantsearch-ecommerce/tree/master/src/config) directory. Unless you need to tweak the components and styles, **this is the only place where you'll need to make edits**.
 
-The [`src/config/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/index.js) file lets you tailor the project to your needs. To learn more about how to configure it, head over to the [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options).
+The [`src/config/settings.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/config/settings.js) file lets you tailor the project to your needs. To learn more about how to configure it, head over to the [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options).
 
 > Read more on [configuration options](https://github.com/algolia/unified-instantsearch-ecommerce/wiki/Configuration-options)
 
 #### Components
 
-The entry point of the project is [`src/index.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/index.js), which sets up the routing and renders the application that lives in [`src/App.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/App.js).
+The entry point of the project is [`src/settings.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/settings.js), which sets up the routing and renders the application that lives in [`src/App.js`](https://github.com/algolia/unified-instantsearch-ecommerce/blob/master/src/App.js).
 
 All React components live under [`src/components/`](https://github.com/algolia/unified-instantsearch-ecommerce/tree/master/src/components). Each custom component comes with its own, colocated Sass stylesheet. It makes it easier to find and edit styles for a given component, or remove associated styles when deleting a custom component.
 
