@@ -18,20 +18,17 @@ Each refinement object contains the following properties:
 **Example:**
 
 ```js
-const config = {
-  // ...
-  refinements: [
-    {
-      {
-      type: 'list',
-      header: 'Brands',
-      label: 'Brand',
-      options: {
-        attribute: 'brand',
-      },
+export const refinements = [
+  {
+    type: 'list',
+    header: 'Brands',
+    label: 'Brand',
+    options: {
+      attribute: 'brand',
     },
-  ]
-}
+  },
+  // ...
+];
 ```
 
 ## Types
@@ -88,24 +85,22 @@ You can also provide more than one path for each level:
 **Example:**
 
 ```js
-const config = {
-  // ...
-  refinements: [
-    {
-      type: 'hierarchical',
-      header: 'Categories',
-      label: 'Category',
-      options: {
-        attributes: [
-          'hierarchicalCategories.lvl0',
-          'hierarchicalCategories.lvl1',
-        ],
-        limit: 6,
-        showMore: true,
-      },
+export const refinements = [
+  {
+    type: 'hierarchical',
+    header: 'Categories',
+    label: 'Category',
+    options: {
+      attributes: [
+        'hierarchicalCategories.lvl0',
+        'hierarchicalCategories.lvl1',
+      ],
+      limit: 6,
+      showMore: true,
     },
-  ],
-};
+  },
+  // ...
+];
 ```
 
 ### `"category"`
@@ -126,21 +121,19 @@ const config = {
 **Example:**
 
 ```js
-const config = {
-  // ...
-  refinements: [
-    {
-      type: 'category',
-      header: 'Categories',
-      label: 'Category',
-      options: {
-        attribute: 'category',
-        limit: 6,
-        showMore: true,
-      },
+export const refinements = [
+  {
+    type: 'category',
+    header: 'Categories',
+    label: 'Category',
+    options: {
+      attribute: 'category',
+      limit: 6,
+      showMore: true,
     },
-  ],
-};
+  },
+  // ...
+];
 ```
 
 ### `"list"`
@@ -161,22 +154,20 @@ const config = {
 **Example:**
 
 ```js
-const config = {
-  // ...
-  refinements: [
-    {
-      type: 'list',
-      header: 'Brands',
-      label: 'Brand',
-      options: {
-        attribute: 'brand',
-        searchable: true,
-        showMore: true,
-        limit: 6,
-      },
+export const refinements = [
+  {
+    type: 'list',
+    header: 'Brands',
+    label: 'Brand',
+    options: {
+      attribute: 'brand',
+      searchable: true,
+      showMore: true,
+      limit: 6,
     },
-  ],
-};
+  },
+  // ...
+];
 ```
 
 ### `"slider"`
@@ -207,23 +198,21 @@ The values inside `attribute` **must be numbers, not strings**.
 **Example:**
 
 ```js
-const config = {
-  // ...
-  refinements: [
-    {
-      type: 'slider',
-      header: 'Price',
-      label: 'Price',
-      options: {
-        attribute: 'price',
-        transformValue: (value) => (
-          <>
-            <span className="uni-Hit-currency">$</span>
-            {value}
-          </>
-        ),
-      },
+export const refinements = [
+  {
+    type: 'slider',
+    header: 'Price',
+    label: 'Price',
+    options: {
+      attribute: 'price',
+      transformValue: (value) => (
+        <>
+          <span className="uni-Hit-currency">$</span>
+          {value}
+        </>
+      ),
     },
-  ],
-};
+  },
+  // ...
+];
 ```
