@@ -18,26 +18,20 @@ A list of sorting options:
 **Example with two additional sortings:**
 
 ```js
-const config = {
-  // ...
-  sorts: [
-    {
-      label: 'Best price',
-      value: 'instant_search_price_asc',
-    },
-    {
-      label: 'Best rating',
-      value: 'instant_search_rating_desc',
-    },
-  ],
-};
+export const sorts = [
+  {
+    label: 'Price ascending',
+    value: 'instant_search_price_asc',
+  },
+  {
+    label: 'Price descending',
+    value: 'instant_search_price_desc',
+  },
+];
 ```
 
 **Example with no additional sorting:**
 
 ```js
-const config = {
-  // ...
-  sorts: [],
-};
+export const sorts = [];
 ```
