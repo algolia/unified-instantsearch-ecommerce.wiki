@@ -8,7 +8,7 @@ These options are necessary to integrate Unified InstantSearch E-commerce in you
 
 Your Algolia Application ID ([find it on your Algolia account](https://www.algolia.com/api-keys)).
 
-## `apiKey`
+## `searchApiKey`
 
 > `string` | required
 
