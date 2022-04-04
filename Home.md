@@ -1,6 +1,7 @@
 <p align="center">
-<img src="https://cl.ly/c3fa6a6b250a/Screenshot%2525202019-05-27%252520at%25252010.17.35.png" />
+<img src="https://user-images.githubusercontent.com/154633/161513098-8a9d8e65-1769-4019-9a2a-377961f1fc59.png" />
 </p>
+
 
 **This project aims to be used by any e-commerce website to bootstrap a search experience powered by Algolia the fastest way possible.**
 
